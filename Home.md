@@ -38,3 +38,14 @@ Before logging in the user should register by giving username, enter firstname, 
     <a href="http://localhost:8100/index.html"><input type="button" value="Register"></a>
  
   </ion-content>`
+Screenshots:
+
+Registration Page:
+
+Before logging in the user should register by giving username, firstname, lastname, password, Confirm password and Register button.
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP6/DocumentationICP6/RegisterPage.png)
+
+Login Page:
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP6/DocumentationICP6/Successful%20Login.png)
