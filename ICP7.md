@@ -40,13 +40,13 @@ _Enter username and password and click register button. On click of register but
 
 **Login:**
 
-Login with the credentials registered in register page.
+_Login with the credentials registered in register page._
 
 ![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP7/Documentation/Successful%20Login.jpg)
 
 **Storage in Firebase:**
 
-Upload a image on login and upload, we get a alert if image upload successfully.
+_Upload a image on login and upload, we get a alert if image upload successfully._
 
 ![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP7/Documentation/Successful%20Login.jpg)
 
