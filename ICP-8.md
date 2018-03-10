@@ -55,3 +55,8 @@ Screen shots:
 
 ![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP8/Documentation/Results%20screen.PNG)
 
+
+Technical Partner Github link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP8
+
+Technical Partner Wiki link: https://github.com/vp5dt/ICP_Assignment/wiki/ICP8-MEAN-application
+
