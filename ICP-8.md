@@ -41,6 +41,22 @@ Here we connected to Api Medic by passing the below json url. we can find the di
                     alert("There was some error processing your request. Please try after some time.");
                 });`
 
+JS Part for NUMBERS API:
+
+`var handler = $http.get("http://numbersapi.com/"+ placeEntered +"/"+ searchQuery +"/date?json");
+
+                handler.success(function (data) {
+                            $scope.venueList[0] = {
+                                "text": data.text,
+                                "year": data.text,
+                                "type": data.text,
+                                "number": data.text,
+                                "found": data.text,
+                            };
+
+
+                })`
+
 Screen shots:
 
 1. Run server.js by giving a port number.Here I used port number 8081, so run http://127.0.0.1:8081/
@@ -55,6 +71,9 @@ Screen shots:
 
 ![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP8/Documentation/Results%20screen.PNG)
 
+4. Screen shot related to NUMBERS API. Here we enter Month and Date of a specific day and we get specialty of that day.
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP8/Documentation/Numbers%20API.png) 
 
 Technical Partner Github link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP8
 
