@@ -10,51 +10,48 @@ Mail-id: vkpcw@mail.umkc.edu
 
 Professor: Yug Yung Lee
 
-**Objective:**
+## The things that cover in this ICP are:
 
-_Creating an application to store and search values in MondoDb._
+1. Using nodeJS server to run our application on our web browser
 
-**Features:**
+2. Use on of our project related API to get JSON data from server side.
 
-_MongoDb._ , Node.js
+### Source Code in index.html pages:
 
-MongoDb Creation: 
+` <div  ng-controller="View1Ctrl" style="top: 200px">
+    <div class="menu" id="div_SearchContainer">
+    <h1 align="absolute" style="text-align: center; color: #2a20b1">Enter ID of an issue</h1>
+    <input type="text" id="txt_issueName" placeholder="Enter ISSUE ID" style="margin-left: 100px"/>
+    <button id="btn_getDescription" ng-click="getDescription()">Get Description of that issue</button>
+    </div>
+    <div id="div_IssueDescription">
+      <h2 style="text-align: center; color: #2a20b1"> Results</h2>
+      <ul>
+       <li ng-repeat="des in DescritpionList" style="font-size: x-large; color: #0e085e; text-align: center; list-style: none; list-style-position:inside;">
+          <a  href="" ng-click="getDescription(des)" style="font-size: x-large; color: #5e5e5e; text-align: center;">{{des.name}}</a>
+        </li>
+      </ul>
+    </div>`
 
-Steps:
+In the above code we are using text input box to take values from the user and sending values to app.js and getting json data on the app.js. Here with the use of getDescription function we are getting description from the **API MedicAPI**
 
-Step:1 Signup into MLAB and create a account.
+## Output Screenshot of Our Application:
 
-![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP9/Documentation/MLAB%20Account.PNG)
+![](https://github.com/vp5dt/ICP_Assignment/blob/master/ICP8/Documentation/Capture4.PNG)
 
-Step: 2 create a mongo database for further usage:
+### Source code to extract data from API:
 
-![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP9/Documentation/DataBase.PNG)
+`   if (issueId != null &&  issueId != "") {
+                document.getElementById('div_DescriptionList').style.display = 'none';
+                //This is the API that gives the list of venues based on the place and search query.
+                var handler = $http.get("https://sandbox-healthservice.priaid.ch/issues/"+issueId+"/info?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImJoYXZlc2hyZWRkeTk5OUBnbWFpbC5jb20iLCJyb2xlIjoiVXNlciIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL3NpZCI6IjI5MTAiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3ZlcnNpb24iOiIyMDAiLCJodHRwOi8vZXhhbXBsZS5vcmcvY2xhaW1zL2xpbWl0IjoiOTk5OTk5OTk5IiwiaHR0cDovL2V4YW1wbGUub3JnL2NsYWltcy9tZW1iZXJzaGlwIjoiUHJlbWl1bSIsImh0dHA6Ly9leGFtcGxlLm9yZy9jbGFpbXMvbGFuZ3VhZ2UiOiJlbi1nYiIsImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvZXhwaXJhdGlvbiI6IjIwOTktMTItMzEiLCJodHRwOi8vZXhhbXBsZS5vcmcvY2xhaW1zL21lbWJlcnNoaXBzdGFydCI6IjIwMTgtMDItMjYiLCJpc3MiOiJodHRwczovL3NhbmRib3gtYXV0aHNlcnZpY2UucHJpYWlkLmNoIiwiYXVkIjoiaHR0cHM6Ly9oZWFsdGhzZXJ2aWNlLnByaWFpZC5jaCIsImV4cCI6MTUyMDYyNjc4MywibmJmIjoxNTIwNjE5NTgzfQ.FxtPiLdOEtlSgKrd1LLLArJ9SrcKAxinlQ3PWOfyUCM&language=en-gb&format=json");
+                handler.success(function (data) {
+                            $scope.desList[0] = {
+                                "name": data.Description
+                            };
+`
 
-Step: 3 create a user in the database.
+Here in the APIMedic API We are passing issue id and getting description of the issue in the json file and printing on the user main screen on clicking the view Description function. We are using this API in out project to extract the disease based on the symptoms on the user entered symptoms.  
 
-![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP9/Documentation/User%20Creation.PNG)
-
-step: 4 we can check the number of documents inserted by the user in collections.
-
-![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP9/Documentation/Collection.PNG)
-
-step: 5 Check the inserted data in click of the user in collections.
-
-![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP9/Documentation/Document.PNG) 
-
-**Code Snippets:**
-
-Creating mongodb connetion:
-
-
-
-`var MongoClient = require('mongodb').MongoClient;
-var assert = require('assert');
-var url = 'mongodb://vineeth1:1234@ds125896.mlab.com:25896/icp9';
-MongoClient.connect(url, function(err, db) {
-    assert.equal(null, err);
-    console.log("Connected correctly to server.");
-    db.close();
-});`
 
 
