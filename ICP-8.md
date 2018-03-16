@@ -49,6 +49,8 @@ In the above code we are using text input box to take values from the user and s
 
 ![](https://github.com/vp5dt/ICP_Assignment/blob/master/ICP8/Documentation/Capture4.PNG)
 
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP8/Documentation/Results%20screen.PNG)
+
 ### Source code to extract data from API:
 
 `   if (issueId != null &&  issueId != "") {
@@ -62,6 +64,12 @@ In the above code we are using text input box to take values from the user and s
 `
 
 Here in the APIMedic API We are passing issue id and getting description of the issue in the json file and printing on the user main screen on clicking the view Description function. We are using this API in out project to extract the disease based on the symptoms on the user entered symptoms.  
+
+Numbers API:
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP8/Documentation/Numbers%20API.png)
+
+
 
 Techcnical Partner Github Link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP8
 Techcnical Partner Wiki Link: https://github.com/vp5dt/ICP_Assignment/wiki/ICP8-MEAN-application
