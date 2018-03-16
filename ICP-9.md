@@ -137,5 +137,5 @@ MongoClient.connect(url, function(err, client) {
 
 Screen shots:
 
-
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP9/Documentation/Searched%20Data.PNG)
 
