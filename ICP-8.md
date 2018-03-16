@@ -10,11 +10,17 @@ Mail-id: vkpcw@mail.umkc.edu
 
 Professor: Yug Yung Lee
 
+**Objective:**
+
+To create an application using client-server model from MEAN stack framework.
+
 ## The things that cover in this ICP are:
 
 1. Using nodeJS server to run our application on our web browser
 
 2. Use on of our project related API to get JSON data from server side.
+
+APIMEDIC API usage code snippets and screen shots. 
 
 ### Source Code in index.html pages:
 
