@@ -41,6 +41,10 @@ APIMEDIC API usage code snippets and screen shots.
 
 In the above code we are using text input box to take values from the user and sending values to app.js and getting json data on the app.js. Here with the use of getDescription function we are getting description from the **API MedicAPI**
 
+**Main Page Screen shot:**
+
+![](https://github.com/sunnyvineethreddy/ASE_ICP-S/blob/master/ICP8/Documentation/Main%20screen.png)
+
 ## Output Screenshot of Our Application:
 
 ![](https://github.com/vp5dt/ICP_Assignment/blob/master/ICP8/Documentation/Capture4.PNG)
